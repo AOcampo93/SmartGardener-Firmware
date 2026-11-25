@@ -1,0 +1,12 @@
+# Credentials: never in the repository
+src/config/secrets.h
+src/config/secrets*.bak
+
+# PlatformIO and editors
+.pio/
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+._*
