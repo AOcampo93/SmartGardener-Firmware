@@ -105,9 +105,11 @@ The server tells the node when to measure next (every 30 minutes by default, up 
 The node subscribes to `jardinero/{device_id}/cmd` and answers on `jardinero/{device_id}/ack`:
 
 ```json
-cmd: { "decision_id": "d-123", "arm": "pump", "action": "on", "value": 10, "unit": "s" }
+cmd: { "decision_id": "d-123", "arm": "valve", "action": "on", "value": 10 }
 ack: { "decision_id": "d-123", "executed": true, "result": "ok", "duration_ms": 10000 }
 ```
+
+In the protocol the pump arm is called `valve` (the same name a solenoid valve will use later), and `value` is the run time in seconds. The arms are `valve`, `fan` and `light`.
 
 Before moving anything, the node checks the order against its own limits. Every arm has a **maximum value compiled into the firmware**, so even if the server fails, an absurd order (like watering for an hour) is rejected. The pump and the fan are switched off by a hardware timer, not by the main loop, so a busy loop can never leave the pump running longer than asked.
 
