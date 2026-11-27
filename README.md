@@ -6,6 +6,14 @@ A small indoor greenhouse that takes care of itself. This repository holds the *
 > **Part 1 (this repo):** the hardware and the firmware of the node.
 > **Part 2 (coming next):** the server, the AI that makes the decisions and the web app that shows the data and sends orders back to the node.
 
+## Video
+
+Watch the full walkthrough of the build (hardware, circuit and firmware) on YouTube:
+
+[![SmartGardener part 1 on YouTube](https://img.youtube.com/vi/HjnZTu2s9HE/maxresdefault.jpg)](https://youtu.be/HjnZTu2s9HE)
+
+**▶ https://youtu.be/HjnZTu2s9HE**
+
 The node follows one simple rule: **it measures, reports and obeys, but it never decides.** All the intelligence lives on the server.
 
 ---
